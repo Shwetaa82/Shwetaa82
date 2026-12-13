@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # Shweta Sharma
 
@@ -37,35 +37,28 @@ I enjoy automating infrastructure and making delivery repeatable. I'm now explor
 
 ---
 
-## ☁️ Azure Technology Stack
-
-<p align="center"><img src="https://skillicons.dev/icons?i=azure,terraform,git&theme=dark" alt="Azure, Terraform, Git" /></p>
-
-![Landing Zone](https://img.shields.io/badge/Azure-Landing%20Zone-3b82f6?style=flat-square)
-![Virtual Machines](https://img.shields.io/badge/Azure-Virtual%20Machines-3b82f6?style=flat-square)
-![Virtual Network](https://img.shields.io/badge/Azure-Virtual%20Network-3b82f6?style=flat-square)
-![Key Vault](https://img.shields.io/badge/Azure-Key%20Vault-3b82f6?style=flat-square)
-![Entra ID](https://img.shields.io/badge/Microsoft-Entra%20ID-3b82f6?style=flat-square)
-
-## ⚙️ DevOps Tools
-
-![Azure DevOps](https://img.shields.io/badge/Azure-DevOps-22d3ee?style=flat-square)
-![Azure Repos](https://img.shields.io/badge/Azure-Repos-22d3ee?style=flat-square)
-![Azure Pipelines](https://img.shields.io/badge/Azure-Pipelines-22d3ee?style=flat-square)
-![Azure Boards](https://img.shields.io/badge/Azure-Boards-22d3ee?style=flat-square)
-![Git](https://img.shields.io/badge/Git-Version%20Control-22d3ee?style=flat-square&logo=git&logoColor=white)
-
-## 🏗️ Infrastructure as Code
-
-![Terraform](https://img.shields.io/badge/Terraform-IaC-a855f7?style=flat-square&logo=terraform&logoColor=white)
-
-## 📈 Monitoring & Observability
-
-![Azure Monitor](https://img.shields.io/badge/Azure-Monitor-3b82f6?style=flat-square)
-
----
-
-## 🤖 Currently Exploring AI
+## Tech Stack
+<table>
+  <tr>
+    <td><b>Cloud &amp; IaC</b></td>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azure/azure-original.svg" width="48" alt="Azure"/><br/>Azure</td>
+    <td align="center" width="120"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/terraform/terraform-original.svg" width="48" alt="Terraform"/><br/>Terraform</td>
+  </tr>
+  <tr>
+    <td><b>DevOps &amp; CI/CD</b></td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azuredevops/azuredevops-original.svg" width="48" alt="Azure DevOps"/><br/>Azure DevOps</td>
+    <td align="center"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="48" alt="Git"/><br/>Git</td>
+  </tr>
+  <tr>
+    <td><b>Azure Services</b></td>
+    <td colspan="2"><code>Landing Zone</code> <code>Virtual Machines</code> <code>VNet</code> <code>Key Vault</code> <code>Monitor</code> <code>Entra ID</code></td>
+  </tr>
+  <tr>
+    <td><b>Azure DevOps</b></td>
+    <td colspan="2"><code>Repos</code> <code>Pipelines</code> <code>Boards</code></td>
+  </tr>
+</table>
+---## 🤖 Currently Exploring AI
 
 *Learning areas, not yet professional experience.*
 
