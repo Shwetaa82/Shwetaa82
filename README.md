@@ -88,7 +88,76 @@ I enjoy automating infrastructure and making delivery repeatable. I'm now explor
 
 ---
 
-## 📊 GitHub Activity
+## Project Architecture (Planned)
+### 1. Azure DevOps CI/CD Automation
+```mermaid
+flowchart LR
+    Dev[Developer] -->|git push| Repo[Azure Repos]
+    subgraph Pipeline["Azure Pipelines"]
+        Build[Build] --> Test[Test] --> Art[(Artifact)] --> Deploy[Deploy]
+    end
+    Repo --> Build
+    KV[Azure Key Vault] -.->|secrets| Deploy
+    subgraph VM["Azure Linux VM"]
+        Nginx[Nginx] --> App[FastAPI app]
+    end
+    Deploy --> App
+    User[Users] --> Nginx
+    VM -.->|metrics and logs| Mon[Azure Monitor]
+```
+### 2. Azure Landing Zone with Terraform
+```mermaid
+flowchart TB
+    TF[Terraform] -->|state| State[(Azure Storage)]
+    TF -->|provisions| RG
+    Entra[Microsoft Entra ID] -->|RBAC| RG
+    subgraph RG["Resource Groups"]
+        subgraph VNet["Virtual Network"]
+            subgraph AppNet["App subnet with NSG"]
+                AppVM[Application VM]
+            end
+            subgraph MgmtNet["Management subnet with NSG"]
+                MgmtVM[Management VM]
+            end
+        end
+        KV[Key Vault]
+        LAW[Azure Monitor and Log Analytics]
+    end
+    MgmtVM -->|SSH| AppVM
+    AppVM -->|managed identity| KV
+    AppVM -.->|logs| LAW
+```
+### 3. LLM RAG Knowledge Assistant
+```mermaid
+flowchart LR
+    subgraph Ingest["Document ingestion"]
+        Doc[PDF DOCX TXT MD] --> Load[Text extraction] --> Chunk[Chunking] --> Emb1[Embedding model]
+    end
+    Emb1 --> DB[(ChromaDB)]
+    subgraph Query["Question answering"]
+        User[User] --> UI[Streamlit] --> API[FastAPI] --> Emb2[Embedding model]
+        Ctx[Context builder] --> LLM[LLM] --> Ans[Answer with citations]
+    end
+    Emb2 -->|similarity search| DB
+    DB -->|top chunks| Ctx
+    Ans --> UI
+```
+### 4. MCP AI DevOps Agent
+```mermaid
+flowchart LR
+    User[User] <--> Agent[AI Agent on FastAPI]
+    Agent <--> LLM[LLM]
+    Agent <--> Client[MCP Client]
+    Client <-->|MCP protocol| Server[MCP Server]
+    subgraph Tools["Read-only tools"]
+        T1[Pipeline and build status]
+        T2[Repository info]
+        T3[Logs and metrics]
+    end
+    Server --> T1 & T2 & T3
+    T1 & T2 --> ADO[Azure DevOps API]
+    T3 --> Mon[Azure Monitor API]
+```## 📊 GitHub Activity
 
 <div align="center">
 
