@@ -11,11 +11,111 @@
 
 ---
 
+## ⚡ At a Glance
+
+| | |
+|---|---|
+| **Role** | Azure DevOps Engineer |
+| **Experience** | 1 year DevOps, 6 months SEO & digital marketing |
+| **Core skills** | Azure Landing Zone · Azure DevOps · Azure Pipelines · Terraform |
+| **Location** | Lucknow, India |
+
+---
+
 ## 👩‍💻 About Me
 
 I'm a DevOps engineer from Lucknow with **one year of practical experience** on Microsoft Azure. I've worked with Azure Landing Zone, Azure DevOps and Terraform, along with core infrastructure and identity services.
 
 I enjoy automating infrastructure and making delivery repeatable. I'm now exploring how LLMs and agents can support DevOps workflows. I also bring six months of SEO and digital marketing experience.
+
+---
+
+## 🛠️ Tech Stack
+
+<table>
+<tr><td><b>Cloud &amp; IaC</b></td><td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azure/azure-original.svg" width="44" height="44" alt="Azure"/><br/>Azure</td><td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/terraform/terraform-original.svg" width="44" height="44" alt="Terraform"/><br/>Terraform</td></tr>
+<tr><td><b>CI/CD</b></td><td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azuredevops/azuredevops-original.svg" width="44" height="44" alt="Azure DevOps"/><br/>Azure DevOps</td><td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" width="44" height="44" alt="GitHub Actions"/><br/>GitHub Actions</td><td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="44" height="44" alt="Git"/><br/>Git</td></tr>
+</table>
+
+**Azure:** `Landing Zone` `Virtual Machines` `VNet` `Key Vault` `Monitor` `Entra ID` `Repos` `Pipelines` `Boards`
+
+### 🔐 DevSecOps (Learning)
+
+<table>
+<tr><td><b>SAST &amp; DAST</b></td><td align="center" width="110"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/sonarqube/sonarqube-original.svg" width="44" height="44" alt="SonarQube"/><br/>SonarQube</td><td align="center" width="110"><img src="https://cdn.simpleicons.org/checkmarx" width="44" height="44" alt="Checkmarx"/><br/>Checkmarx</td><td align="center" width="110"><img src="https://cdn.simpleicons.org/snyk" width="44" height="44" alt="Snyk"/><br/>Snyk</td><td align="center" width="110"><img src="https://cdn.simpleicons.org/zap" width="44" height="44" alt="OWASP ZAP"/><br/>OWASP ZAP</td><td align="center" width="110"><img src="https://cdn.simpleicons.org/burpsuite" width="44" height="44" alt="Burp Suite"/><br/>Burp Suite</td></tr>
+<tr><td><b>Dependency &amp; Container</b></td><td align="center" width="110"><img src="https://cdn.simpleicons.org/trivy" width="44" height="44" alt="Trivy"/><br/>Trivy</td><td align="center" width="110"><img src="https://cdn.simpleicons.org/snyk" width="44" height="44" alt="Snyk"/><br/>Snyk</td><td align="center" width="110"><img src="https://cdn.simpleicons.org/owasp/3b82f6" width="44" height="44" alt="Dependency-Check"/><br/>Dependency-Check</td></tr>
+</table>
+
+**Practices:** `Git Flow` `Dev → QA → UAT → Prod` `Manual Approvals` `Quality Gates` `Vulnerability Management`
+
+---
+
+## 🚀 Featured Projects
+
+*Architecture designs. Code is coming project by project. Click to expand.*
+
+<details>
+<summary><b>Azure DevOps CI/CD Automation</b> · 🟡 Planned<br/>YAML pipeline to build, test and deploy to an Azure VM</summary>
+
+```mermaid
+flowchart LR
+  Dev[Developer] --> Repo[Azure Repos] --> Build[Build] --> Test[Test] --> Deploy[Deploy]
+  KV[Key Vault] -.->|secrets| Deploy
+  Deploy --> VM[Linux VM with Nginx]
+  User[Users] --> VM
+  VM -.-> Mon[Azure Monitor]
+```
+
+</details>
+
+<details>
+<summary><b>Azure Landing Zone with Terraform</b> · 🟡 Planned<br/>Landing Zone-inspired networking, identity and monitoring</summary>
+
+```mermaid
+flowchart TB
+  TF[Terraform] --> RG
+  Entra[Entra ID] -->|RBAC| RG
+  subgraph RG[Resource Group]
+    subgraph VNet[Virtual Network]
+      App[App subnet VM]
+      Mgmt[Management subnet VM]
+    end
+    KV[Key Vault]
+    Mon[Azure Monitor]
+  end
+  Mgmt -->|SSH| App
+  App -->|managed identity| KV
+  App -.->|logs| Mon
+```
+
+</details>
+
+<details>
+<summary><b>LLM RAG Knowledge Assistant</b> · 🟡 Planned<br/>Document Q&amp;A with source citations</summary>
+
+```mermaid
+flowchart LR
+  Doc[Documents] --> Chunk[Chunking] --> Emb[Embeddings] --> DB[(Vector DB)]
+  User[User] --> UI[Streamlit] --> API[FastAPI]
+  API -->|search| DB
+  DB -->|top chunks| API
+  API --> LLM[LLM] --> Ans[Cited answer]
+```
+
+</details>
+
+<details>
+<summary><b>MCP AI DevOps Agent</b> · 🟡 Planned<br/>Read-only DevOps insights through MCP tools</summary>
+
+```mermaid
+flowchart LR
+  User[User] <--> Agent[AI Agent] <--> LLM[LLM]
+  Agent <--> Client[MCP Client] <--> Server[MCP Server]
+  Server --> ADO[Azure DevOps API]
+  Server --> Mon[Azure Monitor API]
+```
+
+</details>
 
 ---
 
@@ -37,34 +137,6 @@ I enjoy automating infrastructure and making delivery repeatable. I'm now explor
 
 ---
 
-## ☁️ Azure Technology Stack
-
-<p align="center"><img src="https://skillicons.dev/icons?i=azure,terraform,git&theme=dark" alt="Azure, Terraform, Git" /></p>
-
-![Landing Zone](https://img.shields.io/badge/Azure-Landing%20Zone-3b82f6?style=flat-square)
-![Virtual Machines](https://img.shields.io/badge/Azure-Virtual%20Machines-3b82f6?style=flat-square)
-![Virtual Network](https://img.shields.io/badge/Azure-Virtual%20Network-3b82f6?style=flat-square)
-![Key Vault](https://img.shields.io/badge/Azure-Key%20Vault-3b82f6?style=flat-square)
-![Entra ID](https://img.shields.io/badge/Microsoft-Entra%20ID-3b82f6?style=flat-square)
-
-## ⚙️ DevOps Tools
-
-![Azure DevOps](https://img.shields.io/badge/Azure-DevOps-22d3ee?style=flat-square)
-![Azure Repos](https://img.shields.io/badge/Azure-Repos-22d3ee?style=flat-square)
-![Azure Pipelines](https://img.shields.io/badge/Azure-Pipelines-22d3ee?style=flat-square)
-![Azure Boards](https://img.shields.io/badge/Azure-Boards-22d3ee?style=flat-square)
-![Git](https://img.shields.io/badge/Git-Version%20Control-22d3ee?style=flat-square&logo=git&logoColor=white)
-
-## 🏗️ Infrastructure as Code
-
-![Terraform](https://img.shields.io/badge/Terraform-IaC-a855f7?style=flat-square&logo=terraform&logoColor=white)
-
-## 📈 Monitoring & Observability
-
-![Azure Monitor](https://img.shields.io/badge/Azure-Monitor-3b82f6?style=flat-square)
-
----
-
 ## 🤖 Currently Exploring AI
 
 *Learning areas, not yet professional experience.*
@@ -74,100 +146,6 @@ I enjoy automating infrastructure and making delivery repeatable. I'm now explor
 ![RAG](https://img.shields.io/badge/Exploring-RAG-6d28d9?style=flat-square)
 ![MCP](https://img.shields.io/badge/Exploring-MCP-6d28d9?style=flat-square)
 ![AI Automation](https://img.shields.io/badge/Exploring-AI%20Automation-6d28d9?style=flat-square)
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it will demonstrate | Status |
-|---|---|---|
-| `azure-devops-cicd-automation` | Build, test and deploy to an Azure VM with YAML pipelines | 🟡 Planned |
-| `azure-landing-zone-terraform` | Landing Zone-inspired networking, identity and monitoring | 🟡 Planned |
-| `llm-rag-knowledge-assistant` | Document Q&A with retrieval and source citations | 🟡 Planned |
-| `mcp-ai-devops-agent` | Read-only DevOps insights through MCP tools | 🟡 Planned |
-
----
-
-## Project Architecture (Planned)
-### 1. Azure DevOps CI/CD Automation
-```mermaid
-flowchart LR
-    Dev[Developer] -->|git push| Repo[Azure Repos]
-    subgraph Pipeline["Azure Pipelines"]
-        Build[Build] --> Test[Test] --> Art[(Artifact)] --> Deploy[Deploy]
-    end
-    Repo --> Build
-    KV[Azure Key Vault] -.->|secrets| Deploy
-    subgraph VM["Azure Linux VM"]
-        Nginx[Nginx] --> App[FastAPI app]
-    end
-    Deploy --> App
-    User[Users] --> Nginx
-    VM -.->|metrics and logs| Mon[Azure Monitor]
-```
-### 2. Azure Landing Zone with Terraform
-```mermaid
-flowchart TB
-    TF[Terraform] -->|state| State[(Azure Storage)]
-    TF -->|provisions| RG
-    Entra[Microsoft Entra ID] -->|RBAC| RG
-    subgraph RG["Resource Groups"]
-        subgraph VNet["Virtual Network"]
-            subgraph AppNet["App subnet with NSG"]
-                AppVM[Application VM]
-            end
-            subgraph MgmtNet["Management subnet with NSG"]
-                MgmtVM[Management VM]
-            end
-        end
-        KV[Key Vault]
-        LAW[Azure Monitor and Log Analytics]
-    end
-    MgmtVM -->|SSH| AppVM
-    AppVM -->|managed identity| KV
-    AppVM -.->|logs| LAW
-```
-### 3. LLM RAG Knowledge Assistant
-```mermaid
-flowchart LR
-    subgraph Ingest["Document ingestion"]
-        Doc[PDF DOCX TXT MD] --> Load[Text extraction] --> Chunk[Chunking] --> Emb1[Embedding model]
-    end
-    Emb1 --> DB[(ChromaDB)]
-    subgraph Query["Question answering"]
-        User[User] --> UI[Streamlit] --> API[FastAPI] --> Emb2[Embedding model]
-        Ctx[Context builder] --> LLM[LLM] --> Ans[Answer with citations]
-    end
-    Emb2 -->|similarity search| DB
-    DB -->|top chunks| Ctx
-    Ans --> UI
-```
-### 4. MCP AI DevOps Agent
-```mermaid
-flowchart LR
-    User[User] <--> Agent[AI Agent on FastAPI]
-    Agent <--> LLM[LLM]
-    Agent <--> Client[MCP Client]
-    Client <-->|MCP protocol| Server[MCP Server]
-    subgraph Tools["Read-only tools"]
-        T1[Pipeline and build status]
-        T2[Repository info]
-        T3[Logs and metrics]
-    end
-    Server --> T1 & T2 & T3
-    T1 & T2 --> ADO[Azure DevOps API]
-    T3 --> Mon[Azure Monitor API]
-```## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=Shwetaa82&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub statistics" />
-
-<img src="https://streak-stats.demolab.com?user=Shwetaa82&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shwetaa82&theme=tokyo-night&hide_border=true" alt="Contribution graph" width="100%" />
-
-</div>
 
 ---
 
